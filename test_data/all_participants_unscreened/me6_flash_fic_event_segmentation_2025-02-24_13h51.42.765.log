@@ -1,0 +1,54 @@
+15.5059 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+15.5064 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x7ff1d89b17f0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x7ff1d89b1790>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x7ff1d89b1610>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7ff1d943feb0>, multiSample=False, name='window1', numSamples=2, pos=[427.5, 276.75], screen=0, size=array([3420, 2214]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=True, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+15.5066 	EXP 	window1: mouseVisible = True
+15.5066 	EXP 	window1: backgroundImage = ''
+15.5066 	EXP 	window1: backgroundFit = 'none'
+15.5097 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+15.5097 	EXP 	window1: recordFrameIntervals = False
+15.5890 	EXP 	window1: recordFrameIntervals = True
+16.4224 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+16.4232 	EXP 	window1: mouseVisible = False
+18.8276 	EXP 	flash_fic_event_segmentation: status = STARTED
+18.8279 	EXP 	window1: mouseVisible = True
+18.8621 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+18.8622 	EXP 	window1: mouseVisible = True
+18.8825 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_2', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.15)
+18.8826 	EXP 	window1: mouseVisible = True
+18.8949 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_3', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.15)
+19.0219 	EXP 	Sound vivian set volume 1.000
+19.0221 	EXP 	window1: mouseVisible = True
+19.0264 	EXP 	Created text_4 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_4', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+19.1415 	EXP 	Sound hina set volume 1.000
+19.2311 	EXP 	Sound until_night set volume 1.000
+19.4645 	EXP 	Sound oyster set volume 1.000
+19.6466 	EXP 	Sound sustenance set volume 1.000
+19.7577 	EXP 	Sound angela set volume 1.000
+20.0849 	EXP 	Sound yaip_original set volume 1.000
+0.0185 	EXP 	text: autoDraw = True
+1.0034 	DATA 	Keypress: return
+1.0080 	WARNING 	t of last frame was 20.79ms (=1/48)
+1.0080 	EXP 	text: autoDraw = False
+1.0080 	EXP 	text_2: autoDraw = True
+1.9933 	EXP 	Sound vivian started
+1.9805 	DATA 	Keypress: return
+1.9867 	EXP 	text_2: autoDraw = False
+1.9867 	EXP 	text_3: autoDraw = False
+1.9867 	EXP 	text_4: autoDraw = True
+3.1584 	DATA 	Keypress: space
+3.3743 	DATA 	Keypress: space
+3.6405 	DATA 	Keypress: space
+3.9770 	EXP 	text_4: autoDraw = False
+3.9813 	EXP 	Sound vivian stopped
+5.1219 	EXP 	Sound hina started
+5.1105 	WARNING 	t of last frame was 121.91ms (=1/8)
+5.1105 	EXP 	text_4: autoDraw = False
+7.7012 	DATA 	Keypress: escape
+7.7560 	EXP 	flash_fic_event_segmentation: status = STOPPED
+7.7625 	EXP 	flash_fic_event_segmentation: status = STOPPED
+7.7864 	EXP 	window1: mouseVisible = True

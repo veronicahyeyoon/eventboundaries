@@ -1,0 +1,6 @@
+﻿thisRow.t,notes,reminder.started,text.started,key_resp_2.started,text.stopped,reminder.stopped,key_resp_2.keys,key_resp_2.rt,key_resp_2.duration,instruct_fine.started,instruct_fine.stopped,key_resp_3.keys,instruct_coarse.started,instruct_coarse.stopped,key_resp_4.keys,vivian_play.started,vivian_play.stopped,key_resp_5.keys,hina_play.started,hina.started,participant,condition,segment_type,date,expName,psychopyVersion,frameRate,expStart,
+,,0.014893459039740264,0.02256804204080254,0.02256804204080254,1.0144564170041122,6.685982834023889,return,6.622039624955505,0.04014020803151652,,,,,,,,,,,,meagain,2,coarse,2025-02-24_13h36.36.729,flash_fic_event_segmentation,2023.2.3,None,2025-02-24 13h36.51.751372 -0500,
+,,,,,,,,,,6.686013417027425,6.686072292039171,None,,,,,,,,,meagain,2,coarse,2025-02-24_13h36.36.729,flash_fic_event_segmentation,2023.2.3,None,2025-02-24 13h36.51.751372 -0500,
+,,,,,,,,,,,,,6.686087000009138,6.6861120000248775,None,,,,,,meagain,2,coarse,2025-02-24_13h36.36.729,flash_fic_event_segmentation,2023.2.3,None,2025-02-24 13h36.51.751372 -0500,
+,,,,,,,,,,,,,,,,6.686121209000703,6.863763250003103,None,,,meagain,2,coarse,2025-02-24_13h36.36.729,flash_fic_event_segmentation,2023.2.3,None,2025-02-24 13h36.51.751372 -0500,
+,,,,,,,,,,,,,,,,,,,6.863784167042468,6.983568167333336,,,,,,,,,

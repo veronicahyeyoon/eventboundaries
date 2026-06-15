@@ -1,0 +1,5 @@
+﻿reminder.started,reminder.stopped,key_resp_2.keys,key_resp_2.rt,key_resp_2.duration,participant,condition,date,expName,psychopyVersion,OS,frameRate,instruct_fine.started,instruct_fine.stopped,key_resp_3.keys,key_resp_3.rt,key_resp_3.duration,practice_instructions.started,practice_instructions.stopped,key_resp_5.keys,key_resp_5.rt,key_resp_5.duration,practice_audio_play.started,practice_audio_play.stopped,story_practice_segments.keys,story_practice_segments.rt,story_practice_segments.duration
+0.0006,6.3578,return,6.3399,,84981,4,2025-06-04_17h08.29.093,flash_fic_event_segmentation,2023.2.3,Win32,140.8450704,,,,,,,,,,,,,,,
+,,,,,84981,4,2025-06-04_17h08.29.093,flash_fic_event_segmentation,2023.2.3,Win32,140.8450704,6.358,29.8927,return,23.5117,,,,,,,,,,,
+,,,,,84981,4,2025-06-04_17h08.29.093,flash_fic_event_segmentation,2023.2.3,Win32,140.8450704,,,,,,29.8928,33.0799,return,3.179,,,,,,
+,,,,,84981,4,2025-06-04_17h08.29.093,flash_fic_event_segmentation,2023.2.3,Win32,140.8450704,,,,,,,,,,,33.08,97.081,"[""space"",""space"",""space"",""space""]","[10.991000000000007,12.782100000001492,13.042900000002241,13.213500000000003]","[null,null,null,null]"

@@ -1,0 +1,160 @@
+27.1230 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x7f98e47f99d0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x7f98e47f9970>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x7f98e47f97f0>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7f98e4a59730>, multiSample=False, name='window1', numSamples=2, pos=[427.5, 276.75], screen=0, size=array([3420, 2214]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=True, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+27.1232 	EXP 	window1: mouseVisible = True
+27.1232 	EXP 	window1: backgroundImage = ''
+27.1233 	EXP 	window1: backgroundFit = 'none'
+27.1268 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+27.1269 	EXP 	window1: recordFrameIntervals = False
+27.2137 	EXP 	window1: recordFrameIntervals = True
+27.2595 	WARNING 	t of last frame was 12.97ms (=1/77)
+27.2737 	WARNING 	t of last frame was 14.17ms (=1/70)
+27.3071 	WARNING 	t of last frame was 10.95ms (=1/91)
+27.3570 	WARNING 	t of last frame was 10.96ms (=1/91)
+27.3899 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+27.7069 	EXP 	Screen (0) actual frame rate measured at 120.43Hz
+27.7069 	EXP 	window1: recordFrameIntervals = False
+27.7082 	EXP 	window1: mouseVisible = False
+34.4661 	EXP 	flash_fic_event_segmentation: status = STARTED
+34.4664 	EXP 	window1: mouseVisible = True
+34.5389 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+34.5390 	EXP 	window1: mouseVisible = True
+34.5582 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.035, italic=False, languageStyle='LTR', name='text_2', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.2)
+34.5583 	EXP 	window1: mouseVisible = True
+34.5632 	EXP 	Created text_12 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_12', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+34.9555 	EXP 	Sound little_red set volume 1.000
+34.9557 	EXP 	window1: mouseVisible = True
+34.9597 	EXP 	Created text_13 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_13', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+34.9598 	EXP 	window1: mouseVisible = True
+34.9659 	EXP 	Created text_14 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_14', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+35.2019 	EXP 	Sound hina set volume 1.000
+35.2021 	EXP 	window1: mouseVisible = True
+35.2051 	EXP 	Created text_6 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_6', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+35.2981 	EXP 	Sound until_night set volume 1.000
+35.2983 	EXP 	window1: mouseVisible = True
+35.3013 	EXP 	Created text_5 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_5', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+35.5264 	EXP 	Sound vivian set volume 1.000
+35.5266 	EXP 	window1: mouseVisible = True
+35.5297 	EXP 	Created text_4 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_4', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+35.6452 	EXP 	Sound angela set volume 1.000
+35.6454 	EXP 	window1: mouseVisible = True
+35.6486 	EXP 	Created text_7 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_7', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+35.8459 	EXP 	Sound sustenance set volume 1.000
+35.8461 	EXP 	window1: mouseVisible = True
+35.8494 	EXP 	Created text_8 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_8', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+36.1787 	EXP 	Sound yaip_original set volume 1.000
+36.1788 	EXP 	window1: mouseVisible = True
+36.1819 	EXP 	Created text_9 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_9', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+36.4826 	EXP 	Sound oyster set volume 1.000
+36.4827 	EXP 	window1: mouseVisible = True
+36.4859 	EXP 	Created text_10 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_10', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+36.4860 	EXP 	window1: mouseVisible = True
+36.4984 	EXP 	Created text_11 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_11', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+0.0218 	EXP 	text: autoDraw = True
+3.5058 	DATA 	Keypress: return
+3.5114 	EXP 	text: autoDraw = False
+3.5114 	EXP 	text_2: autoDraw = True
+11.7364 	DATA 	Keypress: return
+11.7418 	EXP 	text_2: autoDraw = False
+11.7418 	EXP 	text_12: autoDraw = True
+16.0151 	EXP 	Sound little_red started
+16.0106 	DATA 	Keypress: return
+16.0155 	EXP 	text_12: autoDraw = False
+16.0155 	EXP 	text_13: autoDraw = True
+24.1320 	DATA 	Keypress: space
+25.1794 	DATA 	Keypress: space
+28.0636 	DATA 	Keypress: space
+28.4646 	DATA 	Keypress: space
+35.0627 	DATA 	Keypress: space
+35.4386 	DATA 	Keypress: space
+35.6119 	DATA 	Keypress: space
+35.8108 	DATA 	Keypress: space
+35.9976 	DATA 	Keypress: space
+36.1446 	DATA 	Keypress: space
+36.2951 	DATA 	Keypress: space
+36.4512 	DATA 	Keypress: space
+36.6292 	DATA 	Keypress: space
+37.3348 	DATA 	Keypress: space
+37.5181 	DATA 	Keypress: space
+37.6703 	DATA 	Keypress: space
+37.9959 	DATA 	Keypress: space
+38.1673 	DATA 	Keypress: space
+38.3111 	DATA 	Keypress: space
+38.4963 	DATA 	Keypress: space
+38.6529 	DATA 	Keypress: space
+38.8283 	DATA 	Keypress: space
+38.9812 	DATA 	Keypress: space
+39.1297 	DATA 	Keypress: space
+39.2964 	DATA 	Keypress: space
+39.4658 	DATA 	Keypress: space
+39.6279 	DATA 	Keypress: space
+39.7786 	DATA 	Keypress: space
+39.9446 	DATA 	Keypress: space
+40.1022 	DATA 	Keypress: space
+40.2540 	DATA 	Keypress: space
+40.4148 	DATA 	Keypress: space
+42.5141 	DATA 	Keypress: space
+42.9301 	DATA 	Keypress: space
+43.3516 	DATA 	Keypress: space
+43.8279 	DATA 	Keypress: space
+44.3186 	DATA 	Keypress: space
+44.7973 	DATA 	Keypress: space
+45.2782 	DATA 	Keypress: space
+45.7875 	DATA 	Keypress: space
+46.2847 	DATA 	Keypress: space
+46.7632 	DATA 	Keypress: space
+47.2298 	DATA 	Keypress: space
+47.6683 	DATA 	Keypress: space
+48.0990 	DATA 	Keypress: space
+48.5451 	DATA 	Keypress: space
+48.9796 	DATA 	Keypress: space
+49.4385 	DATA 	Keypress: space
+49.8968 	DATA 	Keypress: space
+50.3138 	DATA 	Keypress: space
+50.7191 	DATA 	Keypress: space
+50.9358 	DATA 	Keypress: space
+51.1112 	DATA 	Keypress: space
+51.3129 	DATA 	Keypress: space
+51.4802 	DATA 	Keypress: space
+51.6829 	DATA 	Keypress: space
+51.8612 	DATA 	Keypress: space
+52.0799 	DATA 	Keypress: space
+52.2790 	DATA 	Keypress: space
+52.4625 	DATA 	Keypress: space
+52.6451 	DATA 	Keypress: space
+52.8469 	DATA 	Keypress: space
+53.0267 	DATA 	Keypress: space
+53.2172 	DATA 	Keypress: space
+53.4279 	DATA 	Keypress: space
+53.6362 	DATA 	Keypress: space
+53.8624 	DATA 	Keypress: space
+54.0967 	DATA 	Keypress: space
+54.3447 	DATA 	Keypress: space
+54.6107 	DATA 	Keypress: space
+54.8293 	DATA 	Keypress: space
+55.0674 	DATA 	Keypress: space
+55.3008 	DATA 	Keypress: space
+55.5714 	DATA 	Keypress: space
+55.8105 	DATA 	Keypress: space
+56.0264 	DATA 	Keypress: space
+56.2537 	DATA 	Keypress: space
+56.4849 	DATA 	Keypress: space
+65.3296 	DATA 	Keypress: space
+65.4856 	DATA 	Keypress: space
+65.6799 	DATA 	Keypress: space
+69.3946 	DATA 	Keypress: space
+69.5619 	DATA 	Keypress: space
+72.7837 	DATA 	Keypress: space
+76.4208 	DATA 	Keypress: space
+78.4615 	DATA 	Keypress: space
+78.4993 	EXP 	Sound little_red reached end of file
+78.4993 	EXP 	Sound little_red reached end of file
+78.9681 	EXP 	text_13: autoDraw = False
+78.9681 	EXP 	text_14: autoDraw = True
+80.6295 	DATA 	Keypress: return
+80.6342 	EXP 	text_14: autoDraw = False
+82.4839 	EXP 	Sound hina started
+82.4837 	EXP 	text_6: autoDraw = True
+84.5319 	DATA 	Keypress: escape
+84.5771 	EXP 	flash_fic_event_segmentation: status = STOPPED
+84.5836 	EXP 	text_6: autoDraw = False
+84.5837 	EXP 	flash_fic_event_segmentation: status = STOPPED
+84.6096 	EXP 	window1: mouseVisible = True

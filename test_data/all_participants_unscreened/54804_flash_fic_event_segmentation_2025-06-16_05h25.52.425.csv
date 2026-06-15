@@ -1,0 +1,3 @@
+﻿reminder.started,reminder.stopped,key_resp_2.keys,key_resp_2.rt,key_resp_2.duration,participant,condition,date,expName,psychopyVersion,OS,frameRate,instruct_fine.started
+0.0005,272.7984,return,272.7291,,54804,6,2025-06-16_05h25.52.425,flash_fic_event_segmentation,2023.2.3,Win32,59.52380952,
+,,,,,54804,6,2025-06-16_05h25.52.425,flash_fic_event_segmentation,2023.2.3,Win32,59.52380952,272.799

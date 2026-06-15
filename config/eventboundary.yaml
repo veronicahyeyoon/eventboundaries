@@ -1,0 +1,22 @@
+# Input folder
+HUMAN_JUDGED_EVENT_BOUNDARIES_INPUT_FOLDER: "./test_data/human_judged_eventboundaries_participants_screened"
+
+# Data cleaning settings
+STORY_NAMES: "story_4_segments.rt"
+MIN_SECONDS_BETWEEN_PRESSES: 6
+MIN_PRESSES_PER_PARTICIPANT: 5
+GAUSSIAN_SMOOTHING_SIGMA_SECONDS: 2.0
+AGREEMENT_PERCENTILE_CUTOFF: 65
+STORY_LENGTH_IN_SECONDS: 221
+
+# Story length in seconds to replace story length conversion function
+# story_1_in_seconds = 251.8
+# story_2_in_seconds = 194
+# story_3_in_seconds = 374
+# story_4_in_seconds = 221
+# story_5_in_seconds = 367
+# story_6_in_seconds = 530
+# story_7_in_seconds = 478
+
+# Output analysis numpys in an npz dict
+ANALYSIS_NPZ_RECORD: "./data/eventboundary_analysis_record.npz"

@@ -1,0 +1,153 @@
+13.9245 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+13.9251 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fe310be1700>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fe310be16a0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fe310be1520>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7fe2f933ddc0>, multiSample=False, name='window1', numSamples=2, pos=[427.5, 276.75], screen=0, size=array([3420, 2214]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=True, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+13.9253 	EXP 	window1: mouseVisible = True
+13.9253 	EXP 	window1: backgroundImage = ''
+13.9254 	EXP 	window1: backgroundFit = 'none'
+13.9284 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+13.9284 	EXP 	window1: recordFrameIntervals = False
+14.0076 	EXP 	window1: recordFrameIntervals = True
+14.8414 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+14.8422 	EXP 	window1: mouseVisible = False
+17.2653 	EXP 	flash_fic_event_segmentation: status = STARTED
+17.2657 	EXP 	window1: mouseVisible = True
+17.3042 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+17.3043 	EXP 	window1: mouseVisible = True
+17.3272 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_2', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.15)
+17.3273 	EXP 	window1: mouseVisible = True
+17.3410 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_3', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.15)
+17.6573 	EXP 	Sound vivian set volume 1.000
+17.6576 	EXP 	window1: mouseVisible = True
+17.6625 	EXP 	Created text_4 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_4', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+17.7849 	EXP 	Sound hina set volume 1.000
+17.8778 	EXP 	Sound until_night set volume 1.000
+18.1099 	EXP 	Sound oyster set volume 1.000
+18.2962 	EXP 	Sound sustenance set volume 1.000
+18.4057 	EXP 	Sound angela set volume 1.000
+18.8003 	EXP 	Sound yaip_original set volume 1.000
+0.0179 	EXP 	text: autoDraw = True
+4.6558 	DATA 	Keypress: return
+4.6610 	WARNING 	t of last frame was 36.61ms (=1/27)
+4.6610 	EXP 	text: autoDraw = False
+4.6610 	EXP 	text_2: autoDraw = False
+4.6610 	EXP 	text_3: autoDraw = True
+9.0083 	WARNING 	t of last frame was 21.35ms (=1/46)
+13.6414 	EXP 	Sound vivian started
+13.6386 	DATA 	Keypress: return
+13.6436 	WARNING 	t of last frame was 185.46ms (=1/5)
+13.6436 	EXP 	text_3: autoDraw = False
+13.6436 	EXP 	text_4: autoDraw = True
+16.7301 	DATA 	Keypress: space
+16.7583 	WARNING 	t of last frame was 21.66ms (=1/46)
+18.0798 	DATA 	Keypress: space
+18.4628 	DATA 	Keypress: space
+18.6433 	DATA 	Keypress: space
+18.8005 	DATA 	Keypress: space
+18.9459 	DATA 	Keypress: space
+19.0793 	DATA 	Keypress: space
+19.2452 	DATA 	Keypress: space
+19.3826 	DATA 	Keypress: space
+19.5464 	DATA 	Keypress: space
+19.6959 	DATA 	Keypress: space
+19.8311 	DATA 	Keypress: space
+19.8583 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+19.9755 	DATA 	Keypress: space
+20.1032 	DATA 	Keypress: space
+20.2508 	DATA 	Keypress: space
+20.3993 	DATA 	Keypress: space
+20.5505 	DATA 	Keypress: space
+20.6788 	DATA 	Keypress: space
+20.8456 	DATA 	Keypress: space
+20.9818 	DATA 	Keypress: space
+21.1539 	DATA 	Keypress: space
+21.2838 	DATA 	Keypress: space
+21.4459 	DATA 	Keypress: space
+21.6012 	DATA 	Keypress: space
+21.7685 	DATA 	Keypress: space
+21.9364 	DATA 	Keypress: space
+22.0962 	DATA 	Keypress: space
+22.2615 	DATA 	Keypress: space
+22.4174 	DATA 	Keypress: space
+22.5788 	DATA 	Keypress: space
+22.7281 	DATA 	Keypress: space
+22.8997 	DATA 	Keypress: space
+23.0452 	DATA 	Keypress: space
+23.2106 	DATA 	Keypress: space
+26.4672 	DATA 	Keypress: space
+28.1712 	DATA 	Keypress: space
+31.4624 	DATA 	Keypress: space
+31.8617 	DATA 	Keypress: space
+32.2621 	DATA 	Keypress: space
+32.6458 	DATA 	Keypress: space
+33.0172 	DATA 	Keypress: space
+34.5125 	DATA 	Keypress: space
+34.6436 	DATA 	Keypress: space
+34.7801 	DATA 	Keypress: space
+34.8961 	DATA 	Keypress: space
+35.0183 	DATA 	Keypress: space
+35.1441 	DATA 	Keypress: space
+35.2626 	DATA 	Keypress: space
+35.3865 	DATA 	Keypress: space
+35.5127 	DATA 	Keypress: space
+35.6271 	DATA 	Keypress: space
+35.7627 	DATA 	Keypress: space
+35.9005 	DATA 	Keypress: space
+36.0437 	DATA 	Keypress: space
+36.9459 	DATA 	Keypress: space
+37.4362 	DATA 	Keypress: space
+37.5794 	DATA 	Keypress: space
+37.7012 	DATA 	Keypress: space
+37.8629 	DATA 	Keypress: space
+37.9956 	DATA 	Keypress: space
+38.1627 	DATA 	Keypress: space
+38.3109 	DATA 	Keypress: space
+38.4514 	DATA 	Keypress: space
+38.6106 	DATA 	Keypress: space
+38.7631 	DATA 	Keypress: space
+38.9077 	DATA 	Keypress: space
+39.0594 	DATA 	Keypress: space
+39.2012 	DATA 	Keypress: space
+39.3454 	DATA 	Keypress: space
+39.4958 	DATA 	Keypress: space
+39.6349 	DATA 	Keypress: space
+39.7948 	DATA 	Keypress: space
+39.9506 	DATA 	Keypress: space
+40.0965 	DATA 	Keypress: space
+40.2446 	DATA 	Keypress: space
+40.3856 	DATA 	Keypress: space
+40.5470 	DATA 	Keypress: space
+40.7010 	DATA 	Keypress: space
+40.8531 	DATA 	Keypress: space
+41.0178 	DATA 	Keypress: space
+41.1711 	DATA 	Keypress: space
+41.3274 	DATA 	Keypress: space
+41.5027 	DATA 	Keypress: space
+41.6676 	DATA 	Keypress: space
+41.8434 	DATA 	Keypress: space
+41.9958 	DATA 	Keypress: space
+42.1625 	DATA 	Keypress: space
+42.2954 	DATA 	Keypress: space
+42.5123 	DATA 	Keypress: space
+42.6621 	DATA 	Keypress: space
+42.8291 	DATA 	Keypress: space
+42.9849 	DATA 	Keypress: space
+43.1441 	DATA 	Keypress: space
+43.2851 	DATA 	Keypress: space
+43.4456 	DATA 	Keypress: space
+43.5958 	DATA 	Keypress: space
+43.7353 	DATA 	Keypress: space
+43.8959 	DATA 	Keypress: space
+44.0300 	DATA 	Keypress: space
+44.1768 	DATA 	Keypress: space
+44.3211 	DATA 	Keypress: space
+44.4689 	DATA 	Keypress: space
+48.2051 	DATA 	Keypress: escape
+48.2683 	EXP 	flash_fic_event_segmentation: status = STOPPED
+48.2740 	EXP 	text_4: autoDraw = False
+48.2741 	EXP 	flash_fic_event_segmentation: status = STOPPED
+48.3026 	EXP 	window1: mouseVisible = True

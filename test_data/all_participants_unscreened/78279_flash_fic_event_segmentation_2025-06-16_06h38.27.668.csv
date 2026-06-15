@@ -1,0 +1,10 @@
+﻿reminder.started,reminder.stopped,key_resp_2.keys,key_resp_2.rt,key_resp_2.duration,participant,condition,date,expName,psychopyVersion,OS,frameRate,instruct_fine.started,instruct_fine.stopped,key_resp_3.keys,key_resp_3.rt,key_resp_3.duration,practice_instructions.started,practice_instructions.stopped,key_resp_5.keys,key_resp_5.rt,key_resp_5.duration,practice_audio_play.started,practice_audio_play.stopped,story_practice_segments.keys,start_trials.started,start_trials.stopped,key_resp_6.keys,key_resp_6.rt,key_resp_6.duration,pause.started,pause.stopped,hina_play.started,hina_play.stopped,story_1_segments.keys,until_night_play.started,until_night_play.stopped,story_2_segments.keys,vivian_play.started
+0.0008,21.1626,return,21.1143,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,21.1631,33.2789,return,12.0708,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,33.2792,35.5623,return,2.2691,,,,,,,,,,,,,,,,,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,,,,,,35.5625,99.5675,,,,,,,,,,,,,,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,,,,,,,,,99.5689,120.3004,return,20.7012,,,,,,,,,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,,,,,,,,,,,,,,120.3006,120.301,,,,,,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,,,,,,,,,,,,,,,,120.3014,120.3036,,,,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,,,,,,,,,,,,,,,,,,,120.3039,120.305,,
+,,,,,78279,3,2025-06-16_06h38.27.668,flash_fic_event_segmentation,2023.2.3,Win32,60.24096386,,,,,,,,,,,,,,,,,,,,,,,,,,,120.3053

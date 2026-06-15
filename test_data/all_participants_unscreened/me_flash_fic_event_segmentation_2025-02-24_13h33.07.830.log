@@ -1,0 +1,115 @@
+11.1106 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+11.1111 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fa3395a1610>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fa3395a15b0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fa3395a1430>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7fa35902dcd0>, multiSample=False, name='window1', numSamples=2, pos=[427.5, 276.75], screen=0, size=array([3420, 2214]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=True, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+11.1113 	EXP 	window1: mouseVisible = True
+11.1113 	EXP 	window1: backgroundImage = ''
+11.1114 	EXP 	window1: backgroundFit = 'none'
+11.1139 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+11.1139 	EXP 	window1: recordFrameIntervals = False
+11.1926 	EXP 	window1: recordFrameIntervals = True
+11.8931 	EXP 	Screen (0) actual frame rate measured at 120.95Hz
+11.8931 	EXP 	window1: recordFrameIntervals = True
+11.8941 	EXP 	window1: mouseVisible = False
+14.3497 	EXP 	flash_fic_event_segmentation: status = STARTED
+14.3502 	EXP 	window1: mouseVisible = True
+14.3900 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+14.3901 	EXP 	window1: mouseVisible = True
+14.4142 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_2', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.15)
+14.4143 	EXP 	window1: mouseVisible = True
+14.4289 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='text_3', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.15)
+14.7714 	EXP 	Sound vivian set volume 1.000
+14.7716 	EXP 	window1: mouseVisible = True
+14.7768 	EXP 	Created text_4 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_4', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+14.9056 	EXP 	Sound hina set volume 1.000
+15.0035 	EXP 	Sound until_night set volume 1.000
+15.3127 	EXP 	Sound oyster set volume 1.000
+15.5132 	EXP 	Sound sustenance set volume 1.000
+15.6302 	EXP 	Sound angela set volume 1.000
+15.9736 	EXP 	Sound yaip_original set volume 1.000
+0.0246 	EXP 	text: autoDraw = True
+0.8645 	DATA 	Keypress: return
+0.8693 	WARNING 	t of last frame was 25.77ms (=1/38)
+0.8693 	EXP 	text: autoDraw = False
+0.8693 	EXP 	text_2: autoDraw = True
+5.6860 	EXP 	Sound vivian started
+5.6776 	DATA 	Keypress: return
+5.6826 	WARNING 	t of last frame was 196.62ms (=1/5)
+5.6826 	EXP 	text_2: autoDraw = False
+5.6826 	EXP 	text_3: autoDraw = False
+5.6826 	EXP 	text_4: autoDraw = True
+14.9143 	DATA 	Keypress: space
+17.6919 	DATA 	Keypress: space
+18.0458 	DATA 	Keypress: space
+18.4141 	DATA 	Keypress: space
+18.5747 	DATA 	Keypress: space
+18.6879 	DATA 	Keypress: space
+18.8450 	DATA 	Keypress: space
+18.9965 	DATA 	Keypress: space
+19.1408 	DATA 	Keypress: space
+19.3151 	DATA 	Keypress: space
+19.4569 	DATA 	Keypress: space
+19.6041 	DATA 	Keypress: space
+19.7464 	DATA 	Keypress: space
+19.8721 	DATA 	Keypress: space
+20.1795 	DATA 	Keypress: space
+20.3078 	DATA 	Keypress: space
+20.4400 	DATA 	Keypress: space
+20.5563 	DATA 	Keypress: space
+20.6744 	DATA 	Keypress: space
+20.7902 	DATA 	Keypress: space
+20.9060 	DATA 	Keypress: space
+21.0131 	DATA 	Keypress: space
+21.2753 	DATA 	Keypress: space
+21.4129 	DATA 	Keypress: space
+21.5390 	DATA 	Keypress: space
+21.6895 	DATA 	Keypress: space
+21.8231 	DATA 	Keypress: space
+22.7242 	DATA 	Keypress: space
+23.7241 	DATA 	Keypress: space
+24.1461 	DATA 	Keypress: space
+24.5479 	DATA 	Keypress: space
+24.9411 	DATA 	Keypress: space
+25.3228 	DATA 	Keypress: space
+25.7226 	DATA 	Keypress: space
+26.1244 	DATA 	Keypress: space
+26.5409 	DATA 	Keypress: space
+26.9578 	DATA 	Keypress: space
+27.3808 	DATA 	Keypress: space
+27.7636 	DATA 	Keypress: space
+28.1574 	DATA 	Keypress: space
+28.5496 	DATA 	Keypress: space
+28.9628 	DATA 	Keypress: space
+29.3610 	DATA 	Keypress: space
+29.7792 	DATA 	Keypress: space
+30.1796 	DATA 	Keypress: space
+49.3693 	WARNING 	t of last frame was 25.85ms (=1/38)
+61.2412 	DATA 	Keypress: space
+73.8922 	DATA 	Keypress: left
+73.8970 	WARNING 	t of last frame was 27.02ms (=1/37)
+74.1081 	DATA 	Keypress: left
+76.8428 	DATA 	Keypress: space
+76.9917 	DATA 	Keypress: space
+77.1411 	DATA 	Keypress: space
+77.3148 	DATA 	Keypress: space
+77.4584 	DATA 	Keypress: space
+77.6079 	DATA 	Keypress: space
+77.7492 	DATA 	Keypress: space
+77.8995 	DATA 	Keypress: space
+77.9205 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+78.0409 	DATA 	Keypress: space
+78.1919 	DATA 	Keypress: space
+78.3237 	DATA 	Keypress: space
+78.4743 	DATA 	Keypress: space
+78.6062 	DATA 	Keypress: space
+80.2082 	DATA 	Keypress: space
+80.8250 	DATA 	Keypress: space
+81.5095 	DATA 	Keypress: space
+82.2912 	DATA 	Keypress: space
+83.1746 	DATA 	Keypress: space
+98.1911 	DATA 	Keypress: escape
+98.2222 	EXP 	flash_fic_event_segmentation: status = STOPPED
+98.2284 	EXP 	text_4: autoDraw = False
+98.2284 	EXP 	flash_fic_event_segmentation: status = STOPPED
+98.2561 	EXP 	window1: mouseVisible = True
